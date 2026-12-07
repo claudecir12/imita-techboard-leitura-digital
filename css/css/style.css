@@ -1,0 +1,114 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0E1014;
+    color: #FFFFFF;
+    font-family: Arial, sans-serif;
+    padding: 40px 20px;
+}
+
+header {
+    max-width: 900px;
+    margin: 0 auto 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+header h1 {
+    font-size: 24px;
+    color: #FFFFFF;
+}
+
+nav a {
+    text-decoration: none;
+    color: #CCCCCC;
+    margin-right: 15px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #9747FF;
+}
+
+.busca {
+    display: flex;
+    gap: 8px;
+}
+
+input[type="text"] {
+    padding: 8px 14px;
+    border: 1px solid #333;
+    border-radius: 20px;
+    background-color: #1A1D24;
+    color: #FFFFFF;
+    width: 200px;
+    outline: none;
+}
+
+button {
+    background-color: #9747FF;
+    color: #FFFFFF;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+main {
+    max-width: 780px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+#destaque h2 {
+    font-size: 56px;
+    line-height: 1.2;
+    margin-bottom: 24px;
+}
+
+#destaque h2 span {
+    color: #9747FF;
+}
+
+#destaque p {
+    font-size: 20px;
+    color: #CCCCCC;
+    line-height: 1.5;
+    margin-bottom: 40px;
+}
+
+.botao-demo {
+    display: inline-block;
+    background-color: #9747FF;
+    color: #FFFFFF;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 16px 36px;
+    border-radius: 32px;
+    margin-bottom: 48px;
+}
+
+#lancamentos {
+    margin-top: 40px;
+    padding-top: 32px;
+    border-top: 1px solid #222630;
+}
+
+#lancamentos h3 {
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+#lancamentos p {
+    color: #AAAAAA;
+    font-size: 16px;
+}
